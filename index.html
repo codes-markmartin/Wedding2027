@@ -427,7 +427,7 @@ footer .tiny{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;opaci
 
 
 /* I do emphasis */
-.invite .big em.ido,.ido{font-style:italic;font-size:1.25em;color:var(--ink);background:linear-gradient(transparent 62%,var(--champagne) 62%,var(--champagne) 92%,transparent 92%);padding:0 .12em;white-space:nowrap}
+.invite .big em.ido,.ido{font-style:italic;font-size:1.22em;color:var(--ink);white-space:nowrap;text-decoration:underline;text-decoration-color:#b8963e;text-decoration-thickness:1px;text-underline-offset:.2em;padding:0 .04em}
 /* RSVP countdown + notes */
 .rsvp-clock{border:1px solid rgba(239,217,138,.35);border-radius:var(--r);padding:1.4rem 1.5rem;margin-bottom:1.6rem;background:rgba(239,217,138,.06)}
 .rsvp-clock .eyebrow{color:var(--champagne)}
@@ -454,9 +454,9 @@ footer .tiny{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;opaci
 @media (max-width:480px){.pc .b .q.long{font-size:.86rem;line-height:1.25}}
 
 /* arrival time emphasis */
-.arrive{font-family:var(--serif);font-size:2.1rem;line-height:1;background:linear-gradient(transparent 60%,var(--champagne) 60%,var(--champagne) 90%,transparent 90%);padding:0 .15em}
+.arrive{display:inline-block;font-family:var(--serif);font-size:2.5rem;font-weight:400;line-height:1;letter-spacing:.01em;padding-bottom:.22em;border-bottom:1px solid #b8963e;margin-bottom:.35rem}
 .arrive-row dt{color:var(--ink)!important;font-weight:500}
-.tl .ev.key time{justify-self:start;width:fit-content;height:fit-content;background:linear-gradient(transparent 60%,var(--champagne) 60%,var(--champagne) 90%,transparent 90%);padding:0 .1em;align-self:start}
+.tl .ev.key time{justify-self:start;width:fit-content;height:fit-content;align-self:start;font-weight:400;padding-bottom:.18em;border-bottom:1px solid #b8963e}
 .tl .ev.key h4::after{content:"Arrive 2:30 pm for a 3:00 pm start";display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--moss);margin-top:.35rem}
 /* dress pointer */
 .dress-link{display:inline-block;margin-top:.3rem;font-family:var(--sans);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--champagne)}
@@ -716,7 +716,6 @@ footer .tiny{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;opaci
       <div class="swatches" id="swatches"></div>
     </div>
     <div class="dress-rules" id="dressRules"></div>
-    <p class="reserved-note">✦ Please avoid white, ivory, cream and yellow. These are reserved for the bridal party.</p>
     <figure class="together rv" id="together">
       <img src="dress/together.jpg" alt="Guests at a garden black tie wedding" loading="lazy">
       <figcaption><span class="eyebrow">All together</span><b>How it looks on the day</b></figcaption>
@@ -815,7 +814,7 @@ const CONFIG = {
     ["3:00 pm","The ceremony","We say I do before the Lord, surrounded by the people we love."],
     ["3:30 pm","Celebrate","Hugs, photos, and keep your eyes peeled for a surprise beer donkey 😉"],
     ["4:00 pm","Cocktail hour","Drinks and canapés on the terrace as the light turns gold."],
-    ["5:00 pm","Reception","Take your seat for the feast, speeches and toasts, with Isaiah and Kundai keeping things on track."],
+    ["5:00 pm","Reception","Take your seat for dinner, speeches and toasts, with Isaiah and Kundai keeping things on track."],
     ["8:00 pm","Dance floor opens","Your song requests start getting played."],
     ["10:00 pm","Farewell","A send-off under the stars, then off to your room on the estate or safely home."]
   ],
@@ -838,8 +837,8 @@ const CONFIG = {
         ["dress/her5.jpg","Ruffles, feathers & 3D florals"]
       ],
       palette: [["#ee7a2b","Tangerine"],["#ee5a4f","Coral"],["#d9358c","Fuchsia"],["#991b34","Berry"],["#f2a9c0","Blush"],["#b9a3e0","Lilac"],["#9ec3ec","Powder blue"],["#8fd3d6","Aqua"],["#b5c934","Chartreuse"],["#7c8a3a","Olive"]],
-      yes:  ["Floor-length gowns or elegant midi lengths", "Saturated brights and soft pastels", "Bold florals and painterly prints", "Texture with movement: pleats, ruffles, feathers, fringe, sequins, 3D florals", "Halter, strapless, one-shoulder and column silhouettes", "Block heels or dressy flats (the lawns are soft)"],
-      no:   ["White, ivory, cream or yellow", "Casual sundresses or short hemlines", "Stilettos, which will sink into the grass"]
+      yes:  ["Floor-length gowns or elegant midi lengths", "Saturated brights and soft pastels", "Bold florals and painterly prints", "Texture with movement: pleats, ruffles, feathers, fringe, sequins, 3D florals", "Halter, strapless, one-shoulder and column silhouettes"],
+      no:   ["White, ivory or cream", "Casual sundresses or short hemlines"]
     },
     him: {
       intro: "Classic black tie with a summer twist. A tuxedo in black, midnight navy or chocolate is perfect. A sharply tailored suit in a rich, earthy or soft summer tone works beautifully too.",
@@ -849,7 +848,7 @@ const CONFIG = {
       ],
       palette: [["#111111","Black"],["#1f2a44","Midnight navy"],["#3b3e44","Charcoal"],["#5a3a26","Chocolate"],["#6b7352","Olive"],["#9aa58c","Sage"],["#a8c3db","Powder blue"]],
       yes:  ["A tuxedo or dinner jacket in black, midnight navy or chocolate, with a bow tie", "Or a tailored suit in navy, charcoal, olive, sage, chocolate or powder blue, with a tie", "Crisp white or soft pale shirts", "Polished leather shoes or loafers", "A pocket square or botanical-print tie for a pop of colour"],
-      no:   ["White, ivory or cream suits", "Casual chinos, polos or sneakers", "Skipping the jacket (you can take it off for dancing)"]
+      no:   ["Casual chinos, polos or sneakers", "Skipping the jacket (you can take it off for dancing)"]
     }
   },
 
@@ -860,8 +859,8 @@ const CONFIG = {
     ["How do I get there?","Austinvilla is about 35 minutes from Gold Coast Airport, and the last stretch is a winding hinterland road. Please arrive at 2:30 pm for a 3:00 pm start."],
     ["Is there parking?","Yes, there's parking on the estate. If you're driving home, please make sure you have a sober driver."],
     ["What if it rains?","The estate has covered spaces for every part of the day, so we'll celebrate whatever the weather does."],
-    ["Can I take photos during the ceremony?","Please keep the ceremony unplugged and let our photographer catch it. Once the reception starts, snap away."],
-    ["Dietary requirements?","The menu is feasting-style, and the kitchen will cater for allergies and dietary needs. Just list them in your RSVP."]
+    ["Can I take photos during the ceremony?","Please keep the ceremony unplugged and let our photographer catch it."],
+    ["Dietary requirements?","Dinner is served as an alternate drop, with two dishes served alternately around the table. The kitchen will cater for allergies and dietary needs, so just list them in your RSVP."]
   ]
 };
 
